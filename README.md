@@ -4,3 +4,6 @@ It is made for speed. It is aggressive, though it was not built for it. It has m
 
 # Extra
 I know how to design a chess engine but not code one. I asked AI to make the chess engine but I designed it.
+
+# Projects used
+https://github.com/dshawul/nnue-probe and https://github.com/official-stockfish/Stockfish (for the NNUE)
