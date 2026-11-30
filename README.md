@@ -18,7 +18,11 @@ I know how to design a chess engine but not code one. I asked AI to make the che
 
 # Building
 install the nimchess library
+
 in nimchess/uciserver, change `let command = readLine(stdin)` to `let command = readLine(stdin).strip(chars = {'\r', '\n', ' '})`
+
 in nimchess/uciserver, make finalize exportable by changing `proc finalize(server: var UciServer)` to `proc finalize*(server: var UciServer)`
+
 in nimchess/uciserver, make dispatchCommand exportable by changing `proc dispatchCommand(server: var UciServer, command: string): bool =` to `proc dispatchCommand*(server: var UciServer, command: string): bool =`
+
 After that, run the build command. I use nim c -d:release --opt:speed -d:flto Lightning-762.nim. If you want speed optimizations tailored to your system, use nim c -d:release --opt:speed -d:flto --passC:"-march=native" Lightning-762.nim
